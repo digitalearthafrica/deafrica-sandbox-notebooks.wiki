@@ -3,41 +3,97 @@
 ## Setup
 On launch, the sandbox is pre-populated with notebooks from the `deafrica-sandbox-notebooks` repo.
 Specifically, with copies of the notebooks on the master branch of the repo.
-However, for development and review, you'll need your own copy of the `deafrica-sandbox-notebooks` repo that won't be overwritten by the sandbox's launch behavior.
+However, for development and review, you'll need your own copy of the `deafrica-sandbox-notebooks` repo that won't be overwritten by the sandbox's launch behaviour.
+This process requires forking the DE Africa notebooks repository then adding the forked repositroy to your sandbox environment.
 
-To get your own copy of the repository:
-1. Open a terminal from the JupyterLab Launcher (click the "+" New Launcher button on the top-left of JupyterLab, then click "Other > Terminal")
-2. Make a new directory to work in by typing:
+### Forking the DE Africa Notebooks repository.
+Forking a repository allows you to make a personal copy of a project. 
+To do this, you'll need a GitHub account.
+
+1. Visit the home page of the [DE Africa Notebooks repository](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks).
+2. Click the **Fork** button in the top-right corner of the page.
+
+When the fork is complete, you'll be taken to your forked copy of the repository.
+The header for the repository should now be `<username>/deafrica-sandbox-notebooks`, rather than `digitalearthafrica/deafrica-sandbox-notebooks`.
+
+### Adding your forked repository to the DE Africa Sandbox
+This step will allow you to add the forked repository to the DE Africa Sandbox so that you can make changes to the notebooks, and track your own notebooks.
+
+1. Open and log in to the [DE Africa Sandbox](https://sandbox.digitalearth.africa/)
+2. Open a terminal from the JupyterLab Launcher (click the "+" New Launcher button on the top-left of JupyterLab, then click "Other > Terminal")
+3. Make a new directory to work in by typing:
 
     `mkdir dev`
 
-3. You should see the `dev` directory appear in the file structure. Enter the new directory by typing:
+4. You should see the `dev` directory appear in the file structure. In the terminal, enter the new directory by typing:
 
     `cd dev`
 
-4. Clone the notebooks repository by typing:
+5. Clone the forked repository by typing:
 
-    `git clone https://github.com/digitalearthafrica/deafrica-sandbox-notebooks.git`
+    `git clone https://github.com/<username>/deafrica-sandbox-notebooks.git`
 
-5. Enter the notebooks directory by typing:
+    where `<username>` is your GitHub username. 
+    You can retrieve the full URL by going to your forked repository page, clicking the green "Clone or download" button, and copying the displayed URL.
+
+6. Enter the notebooks directory by typing:
 
     `cd deafrica-sandbox-notebooks`
 
+7. Your forked copy will need visibility of the original DE Africa Notebooks repository. 
+This will allow you to update your copy based on changes made by others in the future. 
+Link your forked copy with the original repository by typing
+    `git remote add upstream https://github.com/digitalearthafrica/deafrica-sandbox-notebooks.git`
 
-## Starting a new branch
-1. Start a new branch (using `master` as the base) by typing:
-    * If you are working on the Notebook refresh, name your `branch_to_work_on` in the following format: `notebook-notebookname`. 
-Replace `notebookname` with a simple unique name for the notebook you’re working on. 
-The `notebook-` preface will help people find branches where we’re making new notebooks
+## Working with the forked repository
+You can now work directly in the new `deafrica-sandbox-notebooks` folder.
+This section will cover how to add changes from the original repository to your forked copy, commit your changes to your forked repository on GitHub, and how to merge those changes into the original repository, allowing your notebooks to be shared and used by others.
 
-    `git checkout -b branch_to_work_on master`
+### Updating your forked repository
+We recommend you do this regularly to receive changes that others have contributed.
+You **must** do this before making a pull request back to the original repository (covered below)
 
-## Working on an existing branch
-1. Checkout an existing branch by typing:
+1. Get a view of the up-to-date version of the original repository by typing
 
-    `git checkout --track origin/branch_to_work_on`
+    `git fetch upstream`
 
-## Committing changes and pushing to GitHub
+2. Ensure you're in your repository's master branch by typing
+
+    `git checkout master`
+
+3. Merge the changes from the original repository by typing
+
+    `git merge upstream/master`
+
+4. Add these changes to any branch you're working on (see "Starting a new branch" below) by typing
+
+    `git checkout <branchname>`
+
+    `git merge master`
+
+    Make sure to replace `<branchname>` with the name of your branch, e.g. `feature-newnotebook`
+
+### Starting a new branch
+Branches are a useful way to keep work self-contained until you're ready to add it to the main repository.
+
+1. Start a new branch (using `master` as the base) by typing
+
+    `git checkout -b <branchname> master`
+
+   Make sure to replace `<branchname>` with the name of your branch, e.g. `feature-newnotebook`
+
+### Working on an existing branch
+1. Checkout an existing branch by typing
+
+    `git checkout --track upstream/<branchname>`
+
+   Make sure to replace `<branchname>` with the of the branch you want to use, e.g. `feature-existingnotebook`. You can see a list of branches available on the original repository by typing
+
+    `git branch -r`
+
+    and noting which ones begin with `upstream/`
+
+### Committing changes and pushing to GitHub
 1. See which files you've changed by typing:
 
     `git status`
@@ -51,40 +107,19 @@ The `notebook-` preface will help people find branches where we’re making new 
 5. Push your changes by typing `git push`
     * If this is the first push from this branch, you'll need to type:
 
-    `git push --set-upstream origin branch_to_work_on`
+    `git push --set-upstream origin <branchname>`
 
 ## Creating a pull request
+This section is relevant if you want to incorporate changes you've made into the original DE Africa Notebooks repository.
 
-1. When you’ve pushed your changes and are ready for feedback, visit the pull requests page on the DE Africa Notebooks repository: 
+1. When you're ready to add your changes to the original repository, visit the pull requests page on the DE Africa Notebooks repository: 
 
     https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/pulls
 
-
-2. Your recent push should appear in yellow. Click the green "Compare and make pull request" button to the right.
-3. This will take you to the 'Open pull request' page. 
-4. Add a description of your changes, and select people you’d like to review it
-5. Post it in Slack and ask for feedback
-
-## Contributing to someone else's pull request
-
-1. To make changes/updates/edits to someone else's pull request, first check out the branch you want to edit (e.g. `pull_request_branch`):
-
-    `git checkout --track origin/pull_request_branch`
-
-2. Commit and push any changes you make, which will become part of the open pull request
-
-## Staying up-to-date
-* You should regularly run `git fetch` to check if your branch is behind what's on GitHub
-    * You can update your branch by checking it out, then typing `git pull`
-    * You should regularly do this for the `master` branch
-* If you're planning to perform a pull request, update the branch you want to merge to, and then merge it into your own branch to check for conflicts, for example:
-
-    `git checkout master`
-
-    `git pull`
-
-    `git checkout branch_to_work_on`
-
-    `git merge master`
-
-* When the text message pops up to give the commit a name, it will be in the Vi editor. To accept the default message, hit `Esc` on your keyboard, followed by `:wq`
+2. Click the "Compare across forks" link underneath the "Compare Changes" heading
+3. Select your forked repository from the "head repository:" dropdown. 
+It will be of the form `<username>/deafrica-sandbox-notebooks`
+4. Select the branch that you want to merge from the "compare:" dropdown.
+5. Scroll down to review the changes that you're making.
+6. When you're confident that you're adding the right changes, press the green "Create pull request" button.
+7. Add a description of your changes, and select people you’d like to review it
