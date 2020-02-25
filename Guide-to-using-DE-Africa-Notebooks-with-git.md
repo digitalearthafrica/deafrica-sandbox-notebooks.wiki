@@ -116,10 +116,11 @@ This section is relevant if you want to incorporate changes you've made into the
 
     https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/pulls
 
-2. Click the "Compare across forks" link underneath the "Compare Changes" heading
-3. Select your forked repository from the "head repository:" dropdown. 
+2. Click the green "New pull request" button
+3. Click the "Compare across forks" link underneath the "Compare Changes" heading
+4. Select your forked repository from the "head repository:" dropdown. 
 It will be of the form `<username>/deafrica-sandbox-notebooks`
-4. Select the branch that you want to merge from the "compare:" dropdown.
-5. Scroll down to review the changes that you're making.
-6. When you're confident that you're adding the right changes, press the green "Create pull request" button.
-7. Add a description of your changes, and select people you’d like to review it
+5. Select the branch that you want to merge from the "compare:" dropdown.
+6. Scroll down to review the changes that you're making.
+7. When you're confident that you're adding the right changes, press the green "Create pull request" button.
+8. Add a description of your changes, and select people you’d like to review it
