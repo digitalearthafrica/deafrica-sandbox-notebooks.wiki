@@ -13,9 +13,10 @@
 
 ## Getting started on the DE Africa Sandbox
 
-1. Sign up to the [DE Africa Sandbox JupyterLab](https://sandbox.digitalearth.africa) environment using your email and log in . This may take ~5 minutes if this is the first time signing in to the Sandbox.
-2. One you are logged in to the Sandbox, you will be presented with a selection of ready-made Jupyter notebooks in the Sandbox's built-in file browser which will walk you through getting started with DE Africa. Browse to find a notebook you want to run (e.g. `beginners_guide/01_Jupyter_notebooks.ipynb` and double-click to launch it.
-3. Follow one of the options in [Advanced: contributing back](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki#advanced-contributing-back) to start writing your own notebooks or contribute back to the repository using `git` or Github.
+1. Sign up to the [DE Africa Sandbox JupyterLab](https://sandbox.digitalearth.africa) environment using your email and log in. This may take ~5 minutes if this is the first time signing in to the Sandbox.
+2. Once you are logged in to the Sandbox, you will be presented with a selection of ready-made Jupyter notebooks in the Sandbox's built-in file browser which will walk you through getting started with DE Africa. Browse to find a notebook you want to run (e.g. `beginners_guide/01_Jupyter_notebooks.ipynb` and double-click to launch it.
+3. Please note that **ready-made notebooks are regularly overwritten**. To make and keep changes to an existing notebook, save a copy of that notebook with the following steps: right-click the notebook and select "duplicate" (this will make a copy), then right-click the copy and select "rename". Then work with the copied notebook, which will prevent changes from being overwritten.
+4. To start writing your own notebooks or contribute back to the repository using `git`, follow one of the options in [Advanced: contributing back](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki#advanced-contributing-back).
 
 ## Advanced: contributing back
 
