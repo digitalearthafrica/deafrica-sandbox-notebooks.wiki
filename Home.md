@@ -9,7 +9,7 @@
     * "Explore data" > "Analysis Ready Data > Surface Reflectance and Radar Backscatter"
     * "Explore data" > "Derived Data > Water and Vegetation"
     * "Explore data" > "Ancillary Data > Digital Elevation Models"
-* Join the [Open Data Cube slack](https://opendatacube.slack.com). This is a friendly and active community of Open Data Cube users who are always happy to help answer any questions about DE Africa, Open Data Cube, `xarray` and Python!
+* Join the [Open Data Cube slack](http://slack.opendatacube.org). This is a friendly and active community of Open Data Cube users who are always happy to help answer any questions about DE Africa, Open Data Cube, `xarray` and Python!
 
 ## Getting started on the DE Africa Sandbox
 
