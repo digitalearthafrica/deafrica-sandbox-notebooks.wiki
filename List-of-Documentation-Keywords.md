@@ -9,6 +9,14 @@ Keywords should be consistently formatted and adhere to the following style guid
 ```
 - This will mean that the Docs page will have the index entry "data methods" under "D", followed by "reprojecting" and "resampling"
 
+Some example outputs:
+
+![Screen Shot 2021-03-03 at 4 27 19 pm](https://user-images.githubusercontent.com/25995927/109757669-62108b00-7c3e-11eb-9867-4fdc7103734b.png)
+
+![Screen Shot 2021-03-03 at 4 27 12 pm](https://user-images.githubusercontent.com/25995927/109757672-63da4e80-7c3e-11eb-8b8c-e7aee9f1bbd5.png)
+
+![Screen Shot 2021-03-03 at 4 26 59 pm](https://user-images.githubusercontent.com/25995927/109757680-676dd580-7c3e-11eb-9c84-5031a4dc32e8.png)
+
 
 ## The Keyword cell
 This should appear at the top of the notebooks, as the second cell after the title.
