@@ -11,7 +11,7 @@ along with any additional information that may assist the team in developing thi
 
 # Launch a Request
 
-**Note** to launch a use case request, you will need a GitHub account.
+> To launch a use case request, you will need a GitHub account.
 
 ## From GitHub
 
