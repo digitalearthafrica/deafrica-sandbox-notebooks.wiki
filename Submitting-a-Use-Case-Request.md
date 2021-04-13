@@ -11,7 +11,7 @@ along with any additional information that may assist the team in developing thi
 
 # Launch a Request
 
-> To launch a use case request, you will need a GitHub account.
+> To launch a use case request, you will need a GitHub account. You can sign up for free at [https://github.com/join](https://github.com/join). If you already have an account, click **Sign In** in the top right of the menu and enter your account details.
 
 ## From GitHub
 
