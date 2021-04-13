@@ -1,5 +1,15 @@
 # Digital Earth Africa Notebooks wiki  <img align="right" src="https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/blob/master/Supplementary_data/DE_Africa_Logo_Stacked_RGB_small.jpg">
 
+## Wiki contents
+
+* Home (this page)
+   * Get started with the Digital Earth Africa Sandbox notebook repository by reading the information on this page
+* [Guide to using DE Africa Notebooks with git](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki/Guide-to-using-DE-Africa-Notebooks-with-git)
+   * Step-by-step instructions on how to set up git with the DE Africa notebooks repository. This is useful for version control when making your own changes to notebooks, and if you are contributing back to the repository (see *Advanced: contributing back* below)
+* [Submitting a Use Case Request](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki/Submitting-a-Use-Case-Request) 
+   * Instructions and a template for submitting a use case proposal to the DE Africa team. Specific, detailed proposals that follow the template are most likely to be fulfilled faster
+* [List of Documentation Keywords](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki/List-of-Documentation-Keywords)
+   * A glossary of keywords used in the DE Africa Sandbox Notebooks. It can be used as reference, or as a keyword suggestion guide when creating new notebooks
 
 ## Useful links
 
