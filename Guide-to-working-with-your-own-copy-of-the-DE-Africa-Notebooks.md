@@ -1,5 +1,3 @@
-# Guide to using Git on the Sandbox
-
 ## Setup
 On launch, the sandbox is pre-populated with notebooks from the `deafrica-sandbox-notebooks` repo.
 Specifically, with copies of the notebooks on the master branch of the repo.
