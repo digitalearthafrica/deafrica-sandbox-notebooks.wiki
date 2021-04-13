@@ -4,7 +4,9 @@
 
 * Home (this page)
    * Get started with the Digital Earth Africa Sandbox notebook repository by reading the information on this page
-* [Guide to using DE Africa Notebooks with git](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki/Guide-to-using-DE-Africa-Notebooks-with-git)
+* [Guide to working within your own Git repository on the Sandbox](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki/Guide-to-working-within-your-own-Git-repository-on-the-Sandbox)
+   * Step-by-step instructions on how to set up your own git repository in the DE Africa Sandbox. This is useful for version control and for collaborating with others
+* [Guide to working with your own copy of the DE Africa Notebooks](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki/Guide-to-working-with-your-own-copy-of-the-DE-Africa-Notebooks)
    * Step-by-step instructions on how to set up git with the DE Africa notebooks repository. This is useful for version control when making your own changes to notebooks, and if you are contributing back to the repository (see *Advanced: contributing back* below)
 * [Submitting a Use Case Request](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki/Submitting-a-Use-Case-Request) 
    * Instructions and a template for submitting a use case proposal to the DE Africa team. Specific, detailed proposals that follow the template are most likely to be fulfilled faster
