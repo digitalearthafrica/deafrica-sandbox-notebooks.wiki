@@ -8,7 +8,11 @@ The following instructions are tailored for the Digital Earth Africa Sandbox.
 
 2. Navigate to the folder which contains the files you have edited. Ensure you are on the branch you want to test.
 
-3. Run `pytest --nbval-lax .`. Depending on the Sandbox instance, this could take more than an hour.
+3. Run 
+```
+pytest --nbval-lax .
+```
+Depending on the Sandbox instance, this could take more than an hour.
 
 4. Inspect summary to locate failed notebooks and code cells.
 
