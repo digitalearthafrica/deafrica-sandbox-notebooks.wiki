@@ -12,6 +12,8 @@
    * Instructions and a template for submitting a use case proposal to the DE Africa team. Specific, detailed proposals that follow the template are most likely to be fulfilled faster
 * [List of Documentation Keywords](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki/List-of-Documentation-Keywords)
    * A glossary of keywords used in the DE Africa Sandbox Notebooks. It can be used as reference, or as a keyword suggestion guide when creating new notebooks
+* [Test changes on the DE Africa Sandbox Notebooks repository with Pytest](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki/Test-changes-on-the-Sandbox-Notebook-repository-with-Pytest)
+   * Step-by-step instructions on running a simple Pytest command in the Sandbox to check the integrity of the repository following major changes.
 
 ## Useful links
 
